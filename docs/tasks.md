@@ -28,7 +28,6 @@ Chỉ sửa dòng task của mình (và thêm dòng mới ở cuối bảng). Ng
 | T19 | BTL – Chạy thực nghiệm ≥ 3 lần mỗi cấu hình, thu số liệu và đối chứng baseline | | todo | T17, T18 | |
 | T20 | BTL – Viết báo cáo + slide + video demo, build PDF (chương 1–4 viết song song ngay sau T15; chương kết quả chờ T19) | | todo | T15, T19 | |
 | T21 | BTL – Buổi báo cáo 10/01/2027: chuẩn bị demo và trả lời câu hỏi | | todo | T20 | |
-| T22 | BT 27/12 – Kiểm tra mô hình thang máy bằng SPIN (`bai-tap-nhom/27-12/`) | Sơn | doing | – | Mô hình, thuộc tính, kết quả SPIN và bài nộp đã xong; còn gửi link cho GV |
 
 ## Đã xong
 
@@ -37,3 +36,4 @@ Chỉ sửa dòng task của mình (và thêm dòng mới ở cuối bảng). Ng
 | T01 | Setup repo: cấu trúc thư mục, AGENTS.md, README, template LaTeX báo cáo/slide, script | Sơn/Claude | Template build được bằng tectonic (XeLaTeX); `scripts/`, `templates/` |
 | T10 | BTL – Đọc 3 hướng đề tài (`docs/de-tai-bai-tap-lon.md`), mỗi người đề xuất 1 hướng + lý do | Nhóm | Đóng cùng T11: nhóm đã chốt Hướng 3 |
 | T11 | BTL – Chốt đề tài, đăng ký với GV, cập nhật `bai-tap-lon/README.md` | Nhóm | Chốt Hướng 3 – Agentic Software Testing ngày 27/12/2026; cập nhật `bai-tap-lon/README.md`, `docs/de-tai-bai-tap-lon.md`; xác nhận đăng ký với GV → T12 |
+| T22 | BT 27/12 – Kiểm tra mô hình thang máy bằng SPIN (`bai-tap-nhom/27-12/`) | Sơn | Đã nộp link bài cho GV lúc 11:25 ngày 27/12/2026; mô hình, log và ảnh ở `bai-tap-nhom/27-12/` |
