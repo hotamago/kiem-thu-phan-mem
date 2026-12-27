@@ -1,0 +1,2 @@
+Spin Version 6.5.2 -- 6 December 2019
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0

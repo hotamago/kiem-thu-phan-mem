@@ -1,0 +1,43 @@
+pan: ltl formula b4
+
+(Spin Version 6.5.2 -- 6 December 2019)
+	+ Partial Order Reduction
+
+Full statespace search for:
+	never claim         	+ (b4)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 52 byte, depth reached 2070, errors: 0
+     1837 states, stored
+     8769 states, matched
+    10606 transitions (= stored+matched)
+    17062 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.140	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.330	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    5.341	memory used for DFS stack (-m100000)
+  133.634	total actual memory usage
+
+
+unreached in proctype User
+	/home/hotamago/work/personal/project/hust/kiem-thu-phan-mem/bai-tap-nhom/27-12/src/elevator.pml:34, state 17, "-end-"
+	(1 of 17 states)
+unreached in proctype Controller
+	/home/hotamago/work/personal/project/hust/kiem-thu-phan-mem/bai-tap-nhom/27-12/src/elevator.pml:63, state 41, "-end-"
+	(1 of 41 states)
+unreached in claim b4
+	_spin_nvr.tmp:241, state 20, "(!(!(served)))"
+	_spin_nvr.tmp:241, state 20, "((!(!(door_open))&&!(!(served))))"
+	_spin_nvr.tmp:246, state 28, "(!(!(door_open)))"
+	_spin_nvr.tmp:246, state 28, "(1)"
+	_spin_nvr.tmp:258, state 48, "(!(!(door_open)))"
+	_spin_nvr.tmp:258, state 48, "(1)"
+	_spin_nvr.tmp:263, state 52, "-end-"
+	(4 of 52 states)
+
+pan: elapsed time 0 seconds

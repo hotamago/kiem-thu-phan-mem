@@ -1,0 +1,37 @@
+pan: ltl formula p7
+
+(Spin Version 6.5.2 -- 6 December 2019)
+	+ Partial Order Reduction
+
+Full statespace search for:
+	never claim         	+ (p7)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 52 byte, depth reached 1822, errors: 0
+     1653 states, stored (1999 visited)
+     8680 states, matched
+    10679 transitions (= visited+matched)
+    17475 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.126	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.330	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    5.341	memory used for DFS stack (-m100000)
+  133.634	total actual memory usage
+
+
+unreached in proctype User
+	/home/hotamago/work/personal/project/hust/kiem-thu-phan-mem/bai-tap-nhom/27-12/src/elevator.pml:34, state 17, "-end-"
+	(1 of 17 states)
+unreached in proctype Controller
+	/home/hotamago/work/personal/project/hust/kiem-thu-phan-mem/bai-tap-nhom/27-12/src/elevator.pml:63, state 41, "-end-"
+	(1 of 41 states)
+unreached in claim p7
+	_spin_nvr.tmp:101, state 13, "-end-"
+	(1 of 13 states)
+
+pan: elapsed time 0 seconds

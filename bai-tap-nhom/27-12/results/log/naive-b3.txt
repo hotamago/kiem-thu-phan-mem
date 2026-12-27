@@ -1,0 +1,49 @@
+pan: ltl formula b3
+
+(Spin Version 6.5.2 -- 6 December 2019)
+	+ Partial Order Reduction
+
+Full statespace search for:
+	never claim         	+ (b3)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness enabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 52 byte, depth reached 1822, errors: 0
+     2048 states, stored
+    11698 states, matched
+    13746 transitions (= stored+matched)
+    21497 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.156	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.330	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    5.341	memory used for DFS stack (-m100000)
+  133.634	total actual memory usage
+
+
+unreached in proctype User
+	/home/hotamago/work/personal/project/hust/kiem-thu-phan-mem/bai-tap-nhom/27-12/src/elevator.pml:34, state 17, "-end-"
+	(1 of 17 states)
+unreached in proctype Controller
+	/home/hotamago/work/personal/project/hust/kiem-thu-phan-mem/bai-tap-nhom/27-12/src/elevator.pml:63, state 41, "-end-"
+	(1 of 41 states)
+unreached in claim b3
+	_spin_nvr.tmp:185, state 26, "(!(!(((((floor>1)&&req[1])||((floor>2)&&req[2]))||((floor>3)&&req[3])))))"
+	_spin_nvr.tmp:185, state 26, "((!(!(((((floor>1)&&req[1])||((floor>2)&&req[2]))||((floor>3)&&req[3]))))&&!(!(up))))"
+	_spin_nvr.tmp:190, state 34, "(!(!(up)))"
+	_spin_nvr.tmp:190, state 34, "(1)"
+	_spin_nvr.tmp:195, state 42, "(!(!(((((floor<2)&&req[2])||((floor<3)&&req[3]))||((floor<4)&&req[4])))))"
+	_spin_nvr.tmp:195, state 42, "((!(!(((((floor<2)&&req[2])||((floor<3)&&req[3]))||((floor<4)&&req[4]))))&&!(up)))"
+	_spin_nvr.tmp:200, state 50, "(!(up))"
+	_spin_nvr.tmp:200, state 50, "(1)"
+	_spin_nvr.tmp:212, state 70, "(!(!(up)))"
+	_spin_nvr.tmp:212, state 70, "(1)"
+	_spin_nvr.tmp:224, state 90, "(!(up))"
+	_spin_nvr.tmp:224, state 90, "(1)"
+	_spin_nvr.tmp:229, state 94, "-end-"
+	(7 of 94 states)
+
+pan: elapsed time 0 seconds
