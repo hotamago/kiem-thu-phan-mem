@@ -1,6 +1,6 @@
 # Kết quả kiểm tra SPIN – bài tập nhóm 27/12/2026 (hệ thống thang máy)
 
-Nguồn số liệu: [`ket-qua.csv`](ket-qua.csv) (các cột `cau_hinh,thuoc_tinh,errors,trang_thai,do_sau`), chép từ log trong [`log/`](log). Công cụ: SPIN 6.5.2, gcc 15.2.0 ([`phien-ban.txt`](phien-ban.txt)). Cách chạy lại: `bash src/run.sh` (xem [`../task.md`](../task.md)).
+Ảnh chụp terminal dùng trong bài nộp: [`anh/`](anh). Nguồn số liệu: [`ket-qua.csv`](ket-qua.csv) (các cột `cau_hinh,thuoc_tinh,errors,trang_thai,do_sau`), chép từ log trong [`log/`](log). Công cụ: SPIN 6.5.2, gcc 15.2.0 ([`phien-ban.txt`](phien-ban.txt)). Cách chạy lại: `bash src/run.sh` (xem [`../task.md`](../task.md)).
 
 Ba cấu hình:
 
@@ -30,7 +30,7 @@ Ba cấu hình:
 | b1_2 | `[] (req[2] -> (req[2] U (floor == 2 && door_open)))` | Yêu cầu tầng 2 được giữ tới khi cửa mở ở đúng tầng đó (quy tắc 3) | 0 | 1 | 1 | 1898 |
 | b1_3 | `[] (req[3] -> (req[3] U (floor == 3 && door_open)))` | Yêu cầu tầng 3 được giữ tới khi cửa mở ở đúng tầng đó (quy tắc 3) | 0 | 1 | 1 | 1898 |
 | b1_4 | `[] (req[4] -> (req[4] U (floor == 4 && door_open)))` | Yêu cầu tầng 4 được giữ tới khi cửa mở ở đúng tầng đó (quy tắc 3) | 0 | 1 | 1 | 1923 |
-| b2 | `[] (moving -> ((up && ABOVE) \|\| (!up && BELOW)))` | Chạy lên thì phía trên còn yêu cầu; chạy xuống thì phía dưới còn yêu cầu (quy tắc 4, 5) | 0 | 0 | 0 | 1192 |
+| b2 | `[] (moving -> ((up && ABOVE) \|\| (!up && BELOW)))` | Chạy lên thì phía trên còn yêu cầu; chạy xuống thì phía dưới còn yêu cầu (quy tắc 4) | 0 | 0 | 0 | 1192 |
 | b3 | `[] (((up && ABOVE) -> (up W !ABOVE)) && ((!up && BELOW) -> (!up W !BELOW)))` | Chỉ đổi hướng khi phía trước hết yêu cầu (quy tắc 6) | 0 | 0 | 0 | 2048 |
 | b4 | `[] ((served && !door_open && OTHER) -> (!door_open W !served))` | Đã phục vụ mà tầng khác còn chờ thì không mở cửa lại trước khi rời tầng (quy tắc 8) | 0 | 0 | 1 | 1837 |
 | b5 | `(<>[] !ANY) -> (<>[] (!moving && !door_open))` | Hết yêu cầu mới thì cuối cùng thang đứng yên, đóng cửa (quy tắc 9) | 0 | 1 | 0 | 1318 |

@@ -80,7 +80,7 @@ ltl b1_1 { [] (req[1] -> (req[1] U (floor == 1 && door_open))) }
 ltl b1_2 { [] (req[2] -> (req[2] U (floor == 2 && door_open))) }
 ltl b1_3 { [] (req[3] -> (req[3] U (floor == 3 && door_open))) }
 ltl b1_4 { [] (req[4] -> (req[4] U (floor == 4 && door_open))) }
-/* B2 – quy tắc 4, 5: đang chạy lên (xuống) thì phía trên (dưới) còn yêu cầu */
+/* B2 – quy tắc 4: đang chạy lên (xuống) thì phía trên (dưới) còn yêu cầu */
 ltl b2 { [] (moving -> ((up && ABOVE) || (!up && BELOW))) }
 /* B3 – quy tắc 6: chỉ đổi hướng khi phía trước hết yêu cầu */
 ltl b3 { [] (((up && ABOVE) -> (up W !ABOVE)) && ((!up && BELOW) -> (!up W !BELOW))) }
