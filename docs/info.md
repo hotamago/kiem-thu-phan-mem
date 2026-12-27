@@ -18,7 +18,9 @@ Tất cả đã được mời làm collaborator (quyền write) của repo – 
 
 - Slide bài giảng + đề BTL (file zip `share_SW V&V-…zip` giảng viên chia sẻ): **không đưa lên git**
   (bản quyền GV). Mỗi người tự đặt file zip vào `docs/org/` rồi giải nén tại đó
-  (`unzip -j <file>.zip -d docs/org`); thư mục này đã gitignore. Tóm tắt các hướng BTL:
-  [`de-tai-bai-tap-lon.md`](de-tai-bai-tap-lon.md).
-- Bài tập lớn: [`bai-tap-lon/`](../bai-tap-lon) – nhóm **chưa chọn đề tài**.
+  (`unzip -j <file>.zip -d docs/org`); thư mục này đã gitignore. Tóm tắt các hướng BTL (chi tiết
+  Hướng 3 đã chốt): [`de-tai-bai-tap-lon.md`](de-tai-bai-tap-lon.md).
+- Bài tập lớn: [`bai-tap-lon/`](../bai-tap-lon) – nhóm đã chốt **Hướng 3 – Agentic Software
+  Testing** (27/12/2026), chưa chọn hướng con; kế hoạch ở
+  [`bai-tap-lon/README.md`](../bai-tap-lon/README.md).
 - Bài tập nhóm ngắn trên lớp: [`bai-tap-nhom/`](../bai-tap-nhom), mỗi buổi một thư mục `DD-MM/`.

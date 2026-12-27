@@ -32,8 +32,8 @@ agent của họ) không làm trùng, không sửa đè lên nhau.
   học, Trường CNTT&TT – ĐHBK Hà Nội. **Nhóm 8**, 5 học viên (danh sách: `docs/info.md`).
 - Hai loại bài:
   - **Bài tập nhóm ngắn trên lớp** – `bai-tap-nhom/<DD-MM>/`, mỗi buổi một thư mục.
-  - **Bài tập lớn (BTL)** – `bai-tap-lon/`. Nhóm **chưa chọn đề tài**; 3 hướng của giảng viên được tóm tắt
-    trong `docs/de-tai-bai-tap-lon.md`.
+  - **Bài tập lớn (BTL)** – `bai-tap-lon/`. Nhóm đã chốt **Hướng 3 – Agentic Software Testing**
+    (27/12/2026); chi tiết trong `docs/de-tai-bai-tap-lon.md`, kế hoạch trong `bai-tap-lon/README.md`.
 - Tài liệu gốc của giảng viên (slide, đề BTL) chỉ để ở máy trong `docs/org/` (gitignored). Agent
   đọc bản tóm tắt trong `docs/`; cần chi tiết thì đọc PDF trong `docs/org/` nếu máy có.
 
@@ -46,7 +46,7 @@ agent của họ) không làm trùng, không sửa đè lên nhau.
 | Mã nguồn / test của bài tập ngắn | `bai-tap-nhom/<DD-MM>/src/`, `.../tests/` |
 | Hình dùng trong báo cáo | `.../report/figures/` (hình vẽ/ảnh chụp do nhóm tạo) |
 | Kết quả chạy (coverage, mutation, log) | `.../results/` – báo cáo HTML nặng thì chỉ commit bản tóm tắt (csv/txt/ảnh) |
-| BTL: mã nguồn, thực nghiệm | `bai-tap-lon/` (cấu trúc con chốt sau khi chọn đề tài, ghi vào `bai-tap-lon/README.md`) |
+| BTL: mã nguồn, thực nghiệm | `bai-tap-lon/` (cấu trúc con chốt sau khi nhóm chốt hướng con, ghi vào `bai-tap-lon/README.md`) |
 | BTL: báo cáo / slide | `bai-tap-lon/report/`, `bai-tap-lon/slide/` |
 | Template LaTeX dùng chung | `templates/report/`, `templates/slide/` – chỉ sửa khi cả nhóm cần |
 | Script tiện ích | `scripts/` (Python chỉ dùng thư viện chuẩn, hoặc khai báo phụ thuộc kiểu PEP 723 để chạy bằng `uv run`) |

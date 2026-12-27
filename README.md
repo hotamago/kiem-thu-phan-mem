@@ -22,12 +22,12 @@ Verification & Validation), hệ cao học, Trường CNTT&TT – ĐHBK Hà Nộ
 ├── docs/
 │   ├── info.md                # thông tin nhóm, link danh sách lớp
 │   ├── tasks.md               # bảng task: nhận việc / cập nhật / xong
-│   ├── de-tai-bai-tap-lon.md  # tóm tắt 3 hướng đề tài BTL của giảng viên
+│   ├── de-tai-bai-tap-lon.md  # 3 hướng BTL của giảng viên; chi tiết Hướng 3 đã chốt
 │   ├── latex.md               # hướng dẫn viết & biên dịch báo cáo/slide
 │   └── org/                   # (chỉ ở máy, gitignored) slide + đề gốc của giảng viên
 ├── bai-tap-nhom/              # bài tập nhóm ngắn trên lớp, mỗi buổi một thư mục DD-MM/
 │   └── 22-11/                 # task.md (đề) · assets/ (ảnh đề) · report/ · src/ · tests/ · results/
-├── bai-tap-lon/               # bài tập lớn (chưa chọn đề tài) – report/, slide/, mã nguồn
+├── bai-tap-lon/               # bài tập lớn (Hướng 3 – Agentic Software Testing) – report/, slide/, mã nguồn
 ├── templates/
 │   ├── report/                # template báo cáo LaTeX (XeLaTeX, style HUST đỏ/trắng)
 │   └── slide/                 # template slide Beamer 16:9
@@ -70,4 +70,5 @@ Chi tiết và các quy tắc khác (không bịa số liệu, không commit tà
 | Bài | Thư mục | Trạng thái |
 |---|---|---|
 | BT nhóm 22/11 – Thiết kế test case & đánh giá độ bao phủ cho mã có câu lệnh điều kiện | [`bai-tap-nhom/22-11`](bai-tap-nhom/22-11) | đang làm |
-| Bài tập lớn | [`bai-tap-lon/`](bai-tap-lon) | chưa chọn đề tài – xem [`docs/de-tai-bai-tap-lon.md`](docs/de-tai-bai-tap-lon.md) |
+| BT nhóm 27/12 – Kiểm tra mô hình thang máy bằng SPIN | [`bai-tap-nhom/27-12`](bai-tap-nhom/27-12) | đang làm |
+| Bài tập lớn | [`bai-tap-lon/`](bai-tap-lon) | đã chốt Hướng 3 – Agentic Software Testing (27/12/2026); chưa chọn hướng con – xem [`docs/de-tai-bai-tap-lon.md`](docs/de-tai-bai-tap-lon.md), [`bai-tap-lon/README.md`](bai-tap-lon/README.md) |
